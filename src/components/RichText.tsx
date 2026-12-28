@@ -39,6 +39,10 @@ export const SafeImage: React.FC<{
 }> = ({ src, alt, className = '', onClick }) => {
   const [failed, setFailed] = React.useState(false);
 
+  React.useEffect(() => {
+    setFailed(false);
+  }, [src]);
+
   if (!src || failed) {
     return (
       <div

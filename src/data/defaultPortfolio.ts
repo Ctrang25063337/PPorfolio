@@ -45,18 +45,16 @@ export const DEFAULT_PORTFOLIO: PortfolioState = {
       week: 1,
       code: '1.4',
       zhLabel: '第一周',
-      title: 'Tạo, đổi tên, sao chép, di chuyển và xóa tệp tin, thư mục',
+      title: 'Bài 1: Thao tác cơ bản với tệp tin và thư mục',
       shortNavTitle: 'Thao tác cơ bản với tệp tin và thư mục',
       subtitle:
-        'Báo cáo bài thực hành · Lớp QHL3 – QHL4 · Môn: Nhập môn công nghệ số và ứng dụng trí tuệ nhân tạo · Ngày thực hiện: 17/10/2026',
+        'Rèn luyện kỹ năng tạo, đổi tên, sao chép, di chuyển, xóa tệp tin và thư mục một cách thành thạo trên hệ điều hành Windows (có thể điều chỉnh cho macOS/Linux).',
       shortCategory: 'Quản trị tệp tin',
       updatedDate: '17/10/2026',
       coverImage: IMAGE_PATHS.week1,
       coverCaption: '',
       objectives: [
-        'Mở và làm quen với giao diện Windows File Explorer thông qua phím tắt và biểu tượng trên thanh tác vụ.',
-        'Truy cập đúng ổ đĩa lưu trữ không phải ổ hệ thống (D:, E:) hoặc thư mục Documents, sau đó tạo và đổi tên tệp tin, thư mục con theo đúng quy tắc.',
-        'Thành thạo các thao tác sao chép (Copy & Paste), di chuyển (Cut & Paste), xóa tạm vào Thùng rác, xóa vĩnh viễn (Shift + Delete) và khôi phục tệp tin từ Recycle Bin.',
+        'TẠO, ĐỔI TÊN, SAO CHÉP, DI CHUYỂN VÀ XÓA TỆP TIN, THƯ MỤC',
       ],
       steps: [
         {
@@ -234,18 +232,16 @@ export const DEFAULT_PORTFOLIO: PortfolioState = {
       week: 2,
       code: '2.4',
       zhLabel: '第二周',
-      title: 'Tìm kiếm và đánh giá thông tin học thuật',
+      title: 'Bài 2: Tìm kiếm và đánh giá thông tin học thuật',
       shortNavTitle: 'Tìm kiếm và đánh giá thông tin học tập',
       subtitle:
-        'Chủ đề: Ảnh hưởng của trí tuệ nhân tạo đến quyền riêng tư và bảo vệ dữ liệu cá nhân tại Việt Nam',
+        'I. Mục tiêu: Phát triển kỹ năng tìm kiếm và đánh giá thông tin học thuật từ các nguồn đáng tin cậy.',
       shortCategory: 'Nghiên cứu thông tin',
       updatedDate: 'Tuần 02',
       coverImage: IMAGE_PATHS.week2,
       coverCaption: '',
       objectives: [
-        'Xác định đúng chủ đề, câu hỏi định hướng và nhận diện rủi ro quyền riêng tư do trí tuệ nhân tạo (AI) tạo ra trong bối cảnh Việt Nam.',
-        'Thực hành tìm kiếm định hướng bằng từ khóa song ngữ Việt – Anh, ưu tiên nguồn học thuật có DOI, văn bản pháp luật gốc và tài liệu của tổ chức quốc tế.',
-        'Đánh giá độ tin cậy của từng nguồn tài liệu (ưu điểm, hạn chế) và lập danh mục tài liệu tham khảo chuẩn Harvard Style.',
+        'ẢNH HƯỞNG CỦA TRÍ TUỆ NHÂN TẠO ĐẾN QUYỀN RIÊNG TƯ VÀ BẢO VỆ DỮ LIỆU CÁ NHÂN TẠI VIỆT NAM',
       ],
       steps: [
         {
@@ -489,18 +485,16 @@ export const DEFAULT_PORTFOLIO: PortfolioState = {
       week: 3,
       code: '3.4',
       zhLabel: '第三周',
-      title: 'Viết prompt hiệu quả cho các tác vụ học tập',
+      title: 'Bài 3: Viết Prompt hiệu quả cho các tác vụ học tập',
       shortNavTitle: 'Viết prompt hiệu quả cho các tác vụ học tập',
       subtitle:
-        'Thực hành xây dựng và thử nghiệm câu lệnh (Prompt) theo cấp độ với kiến thức môn Luật Dân sự (Bộ luật Dân sự năm 2015)',
+        'Phát triển kỹ năng viết prompt hiệu quả để tận dụng tối đa khả năng của các mô hình ngôn ngữ lớn trong học tập.',
       shortCategory: 'Trí tuệ nhân tạo',
       updatedDate: 'Tuần 03',
       coverImage: IMAGE_PATHS.week3,
       coverCaption: 'Lá bài The Fool — Minh họa chặng 03 về khám phá trí tuệ nhân tạo và viết prompt.',
       objectives: [
-        'Lựa chọn và phân tích ba tác vụ học tập phổ biến (tóm tắt tài liệu học thuật, giải thích khái niệm phức tạp, tạo bộ câu hỏi ôn tập) gắn với kiến thức môn Luật Dân sự.',
-        'Xây dựng các phiên bản prompt tăng dần từ Cơ bản, Cải tiến đến Nâng cao nhằm kiểm soát cấu trúc trình bày, căn cứ pháp lý và độ chính xác.',
-        'Thử nghiệm thực tế với công cụ AI và lưu trữ ảnh minh chứng ở phần Phụ lục để đối chiếu kết quả.',
+        'THỰC HÀNH XÂY DỰNG VÀ ĐÁNH GIÁ HIỆU QUẢ PROMPT TRONG HỌC TẬP',
       ],
       steps: [
         {
@@ -566,18 +560,16 @@ export const DEFAULT_PORTFOLIO: PortfolioState = {
       week: 4,
       code: '4.4',
       zhLabel: '第四周',
-      title: 'Thực hành sử dụng các công cụ hợp tác trực tuyến trong dự án nhóm',
+      title: 'Bài 4: Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm',
       shortNavTitle: 'Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm',
       subtitle:
-        'Báo cáo cá nhân · Dự án “Ứng dụng trí tuệ nhân tạo và công nghệ số trong lĩnh vực Kinh tế và Pháp luật”',
+        'Thành thạo các công cụ hợp tác trực tuyến và thể hiện năng lực quản lý, điều phối cá nhân trong dự án nhóm.',
       shortCategory: 'Cộng tác số',
       updatedDate: 'Tuần 04',
       coverImage: IMAGE_PATHS.week4,
       coverCaption: 'Lá bài The Magician — Minh họa chặng 04 về giao tiếp và hợp tác trực tuyến.',
       objectives: [
-        'Vận dụng hiệu quả các công cụ hợp tác trực tuyến (Trello, Google Docs, Google Drive, Zalo / Microsoft Teams) trong quy trình làm việc nhóm.',
-        'Thực hành theo dõi tiến độ nhiệm vụ, chỉnh sửa tài liệu đồng thời bằng nhận xét và lịch sử phiên bản, tổ chức thư mục và phân quyền truy cập hợp lý.',
-        'Đánh giá hiệu quả phối hợp, nhận diện khó khăn thực tế và đề xuất giải pháp khắc phục khi triển khai dự án trong một tuần.',
+        'THỰC HÀNH SỬ DỤNG CÁC CÔNG CỤ HỢP TÁC TRỰC TUYẾN TRONG DỰ ÁN NHÓM',
       ],
       steps: [
         {
@@ -677,18 +669,16 @@ export const DEFAULT_PORTFOLIO: PortfolioState = {
       week: 5,
       code: '5.4',
       zhLabel: '第五周',
-      title: 'Sử dụng công cụ AI tạo sinh trong sáng tạo nội dung số',
+      title: 'Bài 5: Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung',
       shortNavTitle: 'Lập kế hoạch và sáng tạo nội dung số đa phương tiện',
       subtitle:
-        'Báo cáo dự án thiết kế infographic “How AI Helps Students Learn English” (AI giúp học sinh học tiếng Anh như thế nào)',
+        'Thành thạo việc sử dụng các công cụ AI tạo sinh để hỗ trợ quá trình sáng tạo nội dung số.',
       shortCategory: 'Sáng tạo nội dung',
       updatedDate: 'Tuần 05',
       coverImage: IMAGE_PATHS.week5,
       coverCaption: 'Lá bài The Death — Minh họa chặng 05 về sáng tạo và đổi mới nội dung số.',
       objectives: [
-        'Kết hợp có trình tự ba nhóm công cụ AI tạo sinh: ChatGPT (nội dung văn bản), DALL·E / Canva AI Image Generator (hình minh họa) và Canva AI Magic Design (gợi ý bố cục).',
-        'Thiết kế infographic “How AI Helps Students Learn English” ngắn gọn, trực quan và phù hợp với học sinh trung học phổ thông.',
-        'Đánh giá, chọn lọc và chỉnh sửa đầu ra của AI; so sánh điểm mạnh – hạn chế của từng công cụ và nhìn nhận đúng vai trò hỗ trợ của AI trong sáng tạo.',
+        'BÁO CÁO SỬ DỤNG CÔNG CỤ AI TẠO SINH TRONG SÁNG TẠO NỘI DUNG SỐ',
       ],
       steps: [
         {
@@ -796,19 +786,17 @@ export const DEFAULT_PORTFOLIO: PortfolioState = {
       week: 6,
       code: '6.4',
       zhLabel: '第六周',
-      title: 'Sử dụng AI có trách nhiệm và đạo đức trong học tập, nghiên cứu',
+      title: 'Bài 6: Sử dụng AI có trách nhiệm trong học tập và nghiên cứu',
       shortNavTitle: 'Sử dụng AI có trách nhiệm trong học tập và nghiên cứu',
       subtitle:
-        'Báo cáo bài tập · Phân tích chính sách, nhật ký dùng AI, đạo đức học thuật và bộ sáu nguyên tắc cá nhân',
+        'Mục tiêu: Phát triển kỹ năng sử dụng AI có trách nhiệm và đạo đức trong học tập và nghiên cứu.',
       shortCategory: 'An toàn & Đạo đức',
       updatedDate: 'Tuần 06',
       coverImage: IMAGE_PATHS.week6,
       coverCaption: 'Lá bài The Lovers — Minh họa chặng 06 về an toàn và liêm chính học thuật.',
       hasCustomSvgPlate: false,
       objectives: [
-        'Phân tích và đối chiếu chính sách sử dụng AI của Trường ĐH Mở TP.HCM (QĐ 623/QĐ-ĐHM), dự thảo Quy chế đào tạo đại học của Bộ GD&ĐT và hướng dẫn của UNESCO (2023).',
-        'Thực hiện nhiệm vụ học tập có sự hỗ trợ của AI kèm nhật ký prompt minh bạch, kiểm chứng nguồn gốc và chỉnh sửa độc lập.',
-        'Xây dựng bộ sáu nguyên tắc cá nhân và infographic tổng hợp về ranh giới giữa hỗ trợ hợp lý – gian lận, sở hữu trí tuệ và phát triển kỹ năng.',
+        'SỬ DỤNG AI CÓ TRÁCH NHIỆM VÀ ĐẠO ĐỨC TRONG HỌC TẬP, NGHIÊN CỨU',
       ],
       steps: [
         {

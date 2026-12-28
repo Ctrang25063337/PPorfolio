@@ -5,7 +5,6 @@ import {
   ExternalLink,
   ImagePlus,
   Link2,
-  PenLine,
   Plus,
   Trash2,
   X,
@@ -172,40 +171,6 @@ export const ProjectDetailPage: React.FC<ProjectDetailPageProps> = ({
           <ArrowLeft className="w-3.5 h-3.5 inline mr-1 -mt-0.5" />
           <span>Dự án / Bài {project.week} ({project.code})</span>
         </button>
-
-        {!isEditing ? (
-          <button
-            type="button"
-            onClick={() => setIsEditing(true)}
-            className="stamp-press inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium
-              border border-[#CBD6CD] dark:border-[#2A434C] bg-[#F1F5EE] dark:bg-[#1B2E36]
-              text-[#20302B] dark:text-[#F2EFE6] hover:border-[#C6433A] dark:hover:border-[#EAB349]
-              rounded-[4px] cursor-pointer"
-          >
-            <PenLine className="w-3.5 h-3.5" />
-            <span>Chỉnh sửa bài {project.code}</span>
-          </button>
-        ) : (
-          <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={() => {
-                setDraft(project);
-                setIsEditing(false);
-              }}
-              className="px-3 py-1.5 text-xs text-[#4E645D] dark:text-[#9FB5AE] hover:text-[#20302B] cursor-pointer"
-            >
-              Hủy
-            </button>
-            <button
-              type="button"
-              onClick={handleSave}
-              className="stamp-press px-3.5 py-1.5 text-xs font-medium bg-[#C6433A] dark:bg-[#E05C4F] text-[#FAF8F2] rounded-[4px] cursor-pointer"
-            >
-              Lưu thay đổi
-            </button>
-          </div>
-        )}
       </div>
 
       {/* Article Header + Vertical Tarot Cover Plate */}

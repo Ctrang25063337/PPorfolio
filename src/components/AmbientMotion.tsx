@@ -21,7 +21,7 @@ export const ScrollReveal: React.FC<RevealProps> = ({
     if (!el) return;
 
     const prefersReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced) {
+    if (prefersReduced || typeof IntersectionObserver === 'undefined') {
       setVisible(true);
       return;
     }
@@ -35,7 +35,7 @@ export const ScrollReveal: React.FC<RevealProps> = ({
           }
         });
       },
-      { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+      { threshold: 0.04, rootMargin: '0px 0px 40px 0px' }
     );
 
     observer.observe(el);

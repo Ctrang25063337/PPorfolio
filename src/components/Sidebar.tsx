@@ -1,5 +1,5 @@
 import React from 'react';
-import { BookOpen, PenLine } from 'lucide-react';
+import { BookOpen } from 'lucide-react';
 import { PageRoute, ProfileData, ProjectItem } from '../types';
 import { SafeImage } from './RichText';
 import { TwinkleStar } from './StickerBadge';
@@ -84,16 +84,6 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <span className="tabular-nums">{profile.classCode}</span>
           </p>
         </div>
-
-        <button
-          type="button"
-          onClick={onOpenProfileEdit}
-          className="mt-2 inline-flex items-center gap-1 text-[10.5px] text-[#4E645D] dark:text-[#9FB5AE]
-            hover:text-[#C6433A] dark:hover:text-[#EAB349] transition-colors cursor-pointer"
-        >
-          <PenLine className="w-3 h-3" />
-          <span>Chỉnh sửa thông tin</span>
-        </button>
       </div>
 
       {/* Mục lục — always open, fixed on left, winding zig-zag dashed trail */}

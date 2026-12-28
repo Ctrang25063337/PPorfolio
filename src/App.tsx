@@ -37,7 +37,8 @@ const PREVIOUS_STORAGE_KEYS = [
   'ooo-portfolio-state-v9',
 ];
 const MIGRATED_KEY = 'ooo-portfolio-preserved-edits-v17';
-const MIGRATED_BAI1_KEY = 'ooo-portfolio-bai1-steps-hd-v1';
+const MIGRATED_BAI1_KEY = 'ooo-portfolio-bai1-sync-v2';
+const MIGRATED_ALL_HEADERS_KEY = 'ooo-portfolio-bai2-6-headers-sync-v1';
 const THEME_KEY = 'neo-chinese-portfolio-theme';
 
 const LEGACY_DEFAULT_TITLES = new Set([
@@ -134,6 +135,9 @@ function loadPortfolio(): PortfolioState {
             proj.id === 'bai-1'
               ? {
                   ...proj,
+                  title: defBai1.title,
+                  subtitle: defBai1.subtitle,
+                  objectives: defBai1.objectives,
                   steps: defBai1.steps,
                 }
               : proj
@@ -141,6 +145,24 @@ function loadPortfolio(): PortfolioState {
         };
       }
       localStorage.setItem(MIGRATED_BAI1_KEY, '1');
+    }
+
+    if (!localStorage.getItem(MIGRATED_ALL_HEADERS_KEY)) {
+      current = {
+        ...current,
+        projects: current.projects.map((proj) => {
+          if (proj.id === 'bai-1') return proj;
+          const def = DEFAULT_PORTFOLIO.projects.find((p) => p.id === proj.id);
+          if (!def) return proj;
+          return {
+            ...proj,
+            title: def.title,
+            subtitle: def.subtitle,
+            objectives: def.objectives,
+          };
+        }),
+      };
+      localStorage.setItem(MIGRATED_ALL_HEADERS_KEY, '1');
     }
 
     return current;
@@ -187,12 +209,16 @@ export default function App() {
 
   useEffect(() => {
     const root = document.documentElement;
-    if (isDark) {
-      root.classList.add('dark');
-      localStorage.setItem(THEME_KEY, 'dark');
-    } else {
-      root.classList.remove('dark');
-      localStorage.setItem(THEME_KEY, 'light');
+    try {
+      if (isDark) {
+        root.classList.add('dark');
+        localStorage.setItem(THEME_KEY, 'dark');
+      } else {
+        root.classList.remove('dark');
+        localStorage.setItem(THEME_KEY, 'light');
+      }
+    } catch {
+      // Ignore storage access errors in restricted production contexts
     }
   }, [isDark]);
 
@@ -317,7 +343,7 @@ export default function App() {
               {currentRoute === 'home' && (
                 <HomePage
                   profile={portfolio.profile}
-                  onOpenProjects={() => navigate('projects')}
+                  onOpenProjects={() => navigate('project-detail', 'bai-1')}
                 />
               )}
 

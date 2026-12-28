@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ArrowRight, PenLine } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { ProjectItem, ReflectionData } from '../types';
 import { ScrollReveal, WeekSixPlate } from './AmbientMotion';
 import { SafeImage } from './RichText';
@@ -467,19 +467,6 @@ export const ProjectsPage: React.FC<ProjectsPageProps> = ({
                 Chia sẻ trải nghiệm cá nhân
               </h2>
             </div>
-
-            <button
-              type="button"
-              onClick={onOpenReflection}
-              className="stamp-press inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[4px]
-                border border-[#CBD6CD] dark:border-[#2A434C]
-                bg-[#F1F5EE] dark:bg-[#1B2E36] text-xs font-medium
-                text-[#20302B] dark:text-[#F2EFE6]
-                hover:border-[#C6433A] dark:hover:border-[#EAB349] cursor-pointer no-print"
-            >
-              <PenLine className="w-3.5 h-3.5" />
-              <span>Chỉnh sửa tại Lời kết</span>
-            </button>
           </div>
 
           {/* Personal Experience Card */}

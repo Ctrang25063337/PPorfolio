@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from 'react';
-import { PenLine } from 'lucide-react';
 import { ProfileData, ReflectionData } from '../types';
 import { ScrollReveal, SealStamp } from './AmbientMotion';
 import { StickerBadge, TwinkleStar } from './StickerBadge';
@@ -49,36 +48,6 @@ export const ReflectionPage: React.FC<ReflectionPageProps> = ({
         <div className="flex items-center gap-3 no-print">
           <TwinkleStar color="#F38FB2" className="w-4 h-4 hidden sm:block" />
           <StickerBadge name="lsp_pastel" className="w-11 h-11 hidden sm:block" tilt={-6} />
-          {!isEditing ? (
-            <button
-              type="button"
-              onClick={() => setIsEditing(true)}
-              className="stamp-press inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium border border-[#CBD6CD] dark:border-[#2A434C] bg-[#F1F5EE] dark:bg-[#1B2E36] text-[#20302B] dark:text-[#F2EFE6] hover:border-[#C6433A] rounded-[4px] cursor-pointer"
-            >
-              <PenLine className="w-3.5 h-3.5" />
-              <span>Chỉnh sửa cảm nhận</span>
-            </button>
-          ) : (
-            <>
-              <button
-                type="button"
-                onClick={() => {
-                  setDraft(reflection);
-                  setIsEditing(false);
-                }}
-                className="px-3 py-1.5 text-xs text-[#4E645D] dark:text-[#9FB5AE] hover:text-[#20302B] cursor-pointer"
-              >
-                Hủy
-              </button>
-              <button
-                type="button"
-                onClick={handleSave}
-                className="stamp-press px-3.5 py-1.5 text-xs font-medium bg-[#C6433A] dark:bg-[#E05C4F] text-[#FAF8F2] rounded-[4px] cursor-pointer"
-              >
-                Lưu tổng kết
-              </button>
-            </>
-          )}
         </div>
       </header>
 
